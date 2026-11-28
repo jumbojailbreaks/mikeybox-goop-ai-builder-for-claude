@@ -9,6 +9,8 @@ item_names.txt
 793 item names (item_...), one per line, in the order they appear in the editor's item list
 json_format.json
 Json format for Claude to follow
+claude_prompt.txt
+prompt for Claude to follow
 LICENSE
 MIT License
 
