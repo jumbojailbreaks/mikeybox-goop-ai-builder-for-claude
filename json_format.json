@@ -1,0 +1,27 @@
+{
+  "itemID": "item_name",
+  "jsonData": "",
+  "stashPos": 0,
+  "children": [],
+  "stuckChildren": [],
+  "grabPos": [
+    0,
+    0,
+    0
+  ],
+  "grabRot": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "state": 0,
+  "ammo": 0,
+  "isBlueprint": true,
+  "scaleModifier": 0,
+  "colorHue": 0,
+  "colorSaturation": 0,
+  "jellyStrength": 0,
+  "stashRow": 0,
+  "stashCol": 0
+}
